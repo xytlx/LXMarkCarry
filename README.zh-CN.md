@@ -1,5 +1,8 @@
 # LXMarkCarry · Markdown 插图随文打包
 
+**0.1.1**  在离线网页按 **Alt + /**，输入按钮或输入框名称，按回车即可定位。不会自动执行操作。按 Esc 返回。 支持系统的减少动画设置。
+
+
 [下载独立程序](https://github.com/xytlx/LXMarkCarry/releases/latest/download/LXMarkCarry.html) · [English](README.md)
 
 **Markdown 插图随文打包**。在 Windows 上双击 **LXMarkCarry.html**，无需安装和联网。首次显示英文，在顶栏选“简体中文”。可以直接用示例试下载。
